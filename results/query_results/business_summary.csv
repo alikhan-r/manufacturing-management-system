@@ -1,0 +1,2 @@
+"total_products","total_materials","total_employees","total_orders","completed_orders","total_produced","total_good","total_defective","defect_percentage","total_material_cost","low_stock_count"
+100,100,150,500,400,135000,133350,1650,1.22,1144000000.00000,100
